@@ -1,0 +1,6 @@
+{
+  "name": "N8N Workflow Builder",
+  "description": "An interactive off-grid visual workflow automation builder with smart Gemini copilot, custom Javascript execution, and live step-by-step simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
